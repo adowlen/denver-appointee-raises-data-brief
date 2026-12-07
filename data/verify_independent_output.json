@@ -1,0 +1,73 @@
+{
+ "all_pass": true,
+ "checks": {
+  "twelve_positions": {
+   "pass": true,
+   "detail": "count=12"
+  },
+  "payroll_total": {
+   "pass": true,
+   "detail": "sum=2371238"
+  },
+  "aviation_raise": {
+   "pass": true,
+   "detail": "raise=147393, pct=42.48"
+  },
+  "finance_raise": {
+   "pass": true,
+   "detail": "raise=111634, pct=60.22"
+  },
+  "three_published_raises": {
+   "pass": true,
+   "detail": "sum=306017"
+  },
+  "remainder": {
+   "pass": true,
+   "detail": "remainder=516329"
+  },
+  "all_twelve_targets_published": {
+   "pass": true,
+   "detail": "count=12"
+  },
+  "slide_raises_sum_to_hr_total": {
+   "pass": true,
+   "detail": "sum=822346"
+  },
+  "targets_sum": {
+   "pass": true,
+   "detail": "sum=3193684"
+  },
+  "exact_contingency": {
+   "pass": true,
+   "detail": "exact total and itemization reproduce"
+  },
+  "gf_decomposition": {
+   "pass": true,
+   "detail": "572010 decomposition and 674953 ceiling reproduce"
+  },
+  "fully_phased_total": {
+   "pass": true,
+   "detail": "2371238+822346=3193584"
+  },
+  "contingency_exhausted": {
+   "pass": true,
+   "detail": "sum=33500000"
+  },
+  "claims_share": {
+   "pass": true,
+   "detail": "pct=68.06"
+  },
+  "phased_path": {
+   "pass": true,
+   "detail": "step1=213170.90, final=297000.00"
+  },
+  "human_scale": {
+   "pass": true,
+   "detail": "2253.00"
+  },
+  "stats_json_consistent": {
+   "pass": true,
+   "detail": "stats.json totals match independent recomputation"
+  }
+ }
+}

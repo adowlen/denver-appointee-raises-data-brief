@@ -1,0 +1,260 @@
+{
+ "above_median_extras_total": 171000,
+ "above_median_positions_count": 5,
+ "bill": {
+  "committee": "Governance and Intergovernmental Relations Committee approved filing 2026-11-17 (5-0)",
+  "dec7_agenda": "Listed under Bills for Introduction on the Denver City Council agenda for Monday, December 7, 2026 (denvergov.org agenda PDF)",
+  "file": "26-1762",
+  "filed": "2026-11-12",
+  "final_vote_expected": "2026-12-14 (reported)",
+  "mechanism": "Amends DRMC 18-91: one-time market adjustment to HR survey targets; automatic quadrennial adjustment from 2031 at the lesser of Denver-area CPI change or average Career Service salary change, floored at zero; quadrennial market review; annual performance reviews that no raise depends on. The bill text sets the method and prints no target dollar amounts.",
+  "refiled": "2026-12-03 (per sponsor's stated plan); refiled title describes the market adjustment as made in three allotments",
+  "sponsor": "Amanda Sawyer (sole sponsor)",
+  "withdrawn": "2026-11-30 at first reading; sponsor cited a filing error (wrong version uploaded)"
+ },
+ "contingency_2026": {
+  "charter_basis": "2 percent of estimated General Fund expenditures, Denver Charter",
+  "contingency_2027": 33800000,
+  "contingency_2027_exact": 33751569,
+  "draws": [
+   {
+    "amount": 3000000,
+    "bill": "26-0758",
+    "destination": "Liability Claims Fund",
+    "month": "2026-06"
+   },
+   {
+    "amount": 18800000,
+    "bill": "26-1107",
+    "destination": "Liability Claims Fund",
+    "month": "2026-08"
+   },
+   {
+    "amount": 11700000,
+    "amount_exact": 11675962,
+    "bill": "26-1710",
+    "destination": "final draw, itemized in the Department of Finance request",
+    "month": "2026-11-30"
+   }
+  ],
+  "final_draw_itemization_exact": [
+   {
+    "amount": 5000000,
+    "item": "Sheriff Department collective bargaining agreement"
+   },
+   {
+    "amount": 2275962,
+    "item": "2027 rental and utility assistance (TRUA)"
+   },
+   {
+    "amount": 1500000,
+    "item": "Outside legal counsel, City Attorney"
+   },
+   {
+    "amount": 1000000,
+    "item": "Liability claims"
+   },
+   {
+    "amount": 1000000,
+    "item": "Vehicle replacement, Risk Fund"
+   },
+   {
+    "amount": 300000,
+    "item": "Municipal Public Defender conflict counsel and job audits"
+   },
+   {
+    "amount": 300000,
+    "item": "Medical Examiner staffer"
+   },
+   {
+    "amount": 300000,
+    "item": "General Services costs"
+   }
+  ],
+  "final_vote": "26-1710 passed 13-0 on 2026-11-30; signed by Mayor Johnston 2026-12-02",
+  "liability_claims_total": 22800000,
+  "total": 33500000,
+  "total_exact": 33475962
+ },
+ "current_salaries_drmc_18_91": {
+  "City Attorney": 216061,
+  "Director of Licensing and Consumer Protection": 154381,
+  "Executive Director of Human Rights and Community Partnerships": 170000,
+  "Manager of Aviation": 346975,
+  "Manager of Community Planning and Development": 184257,
+  "Manager of Finance": 185366,
+  "Manager of General Services": 177332,
+  "Manager of Human Services": 175876,
+  "Manager of Parks and Recreation": 170523,
+  "Manager of Public Health and Environment": 188766,
+  "Manager of Safety": 206481,
+  "Manager of Transportation and Infrastructure": 195220,
+  "source": "Salary table in Denver Revised Municipal Code section 18-91 as carried in Council Bill 26-1762 (filed 2026-11-12), reported from the bill text by Denver Politics, 2026-11-12"
+ },
+ "dec5_secondary_report": {
+  "general_fund_2027": 345000,
+  "general_fund_2028": 210000,
+  "note": "Reports phased General Fund costs of 345000 in 2027 and 210000 in 2028 and that the sponsor was considering an amendment to reduce the proposal, which could change the final cost. These figures are not reconciled with HR's 572010 slide share or the sponsor's 750000 estimate in the record checked.",
+  "source": "Wisevoter, 2026-12-05, secondary summary"
+ },
+ "finance_market_median": 244481,
+ "finance_subordinate_projected_pay": 270000,
+ "general_fund_decomposition_derived": {
+  "aviation_raise_enterprise_fund": 147393,
+  "ceiling_if_aviation_excluded": 674953,
+  "hr_total": 822346,
+  "human_services_slide_raise": 102943,
+  "note": "822346 - 147393 - 102943 = 572010 exactly, which is HR's slide General Fund share. That decomposition treats the full Human Services raise as non-General-Fund, while the sponsor said that salary is only mostly federal grants and called the slide figure wrong, estimating closer to 750000. A salary-only General Fund share cannot exceed 674953 if the aviation raise is enterprise-funded, so the 750000 estimate must include something beyond these salary raises or a different fund split; the record does not reconcile it.",
+  "remainder_equals_hr_general_fund_share": 572010
+ },
+ "history_2025": {
+  "aviation_2025_target": 406511,
+  "cfo_2025_target": 266162,
+  "committee_date": "2025-05-06/07",
+  "furlough_layoff_announcement": "2025-05-22: hiring freeze, mandatory unpaid furlough days (2 to 7 by salary), and layoffs announced by Mayor Johnston",
+  "gap_2025_revenue_shortfall": 50000000,
+  "gap_2026_projected": 200000000,
+  "gap_two_year_combined": 250000000,
+  "layoffs_executed": "169 employees laid off in August 2025; hundreds of vacant positions eliminated",
+  "plan_max_raise_pct": 44,
+  "plan_total_annual_cost": 493000,
+  "pulled_date": "2025-05-16"
+ },
+ "hr_general_fund_share": 572010,
+ "hr_slide_current_discrepancies": {
+  "Manager of Community Planning and Development": {
+   "difference": 100,
+   "ordinance_current": 184257,
+   "slide_current": 184357
+  },
+  "Manager of Human Services": {
+   "difference": 100,
+   "ordinance_current": 175876,
+   "slide_current": 175976
+  },
+  "note": "Denver Politics, 2026-11-13, flags both. The slide's Human Services raise (102943) is computed off the slide current, so the twelve published targets sum to 3193684, which is 100 more than the ordinance payroll total plus the HR total (2371238 + 822346 = 3193584). The planning raise on the slide matches the ordinance figure."
+ },
+ "hr_slide_raises": {
+  "City Attorney": 75422,
+  "Director of Licensing and Consumer Protection": 46990,
+  "Executive Director of Human Rights and Community Partnerships": 17825,
+  "Manager of Aviation": 147393,
+  "Manager of Community Planning and Development": 50405,
+  "Manager of Finance": 111634,
+  "Manager of General Services": 40998,
+  "Manager of Human Services": 102943,
+  "Manager of Parks and Recreation": 46909,
+  "Manager of Public Health and Environment": 49777,
+  "Manager of Safety": 37747,
+  "Manager of Transportation and Infrastructure": 94303,
+  "source": "Raise amounts as printed on the OHR slide as transcribed by Denver Politics, 2026-11-13. They sum to the HR total of 822346."
+ },
+ "hr_targets_published": {
+  "City Attorney": 291483,
+  "Director of Licensing and Consumer Protection": 201371,
+  "Executive Director of Human Rights and Community Partnerships": 187825,
+  "Manager of Aviation": 494368,
+  "Manager of Community Planning and Development": 234662,
+  "Manager of Finance": 297000,
+  "Manager of General Services": 218330,
+  "Manager of Human Services": 278919,
+  "Manager of Parks and Recreation": 217432,
+  "Manager of Public Health and Environment": 238543,
+  "Manager of Safety": 244228,
+  "Manager of Transportation and Infrastructure": 289523,
+  "source": "Office of Human Resources '2026 Market Survey Findings with Compression Analysis' slide, transcribed in full by Denver Politics, 2026-11-13, and corroborated by The Badger, 2026-11-18. All twelve recommended targets were published there; earlier package versions that said only three were published were wrong and have been corrected."
+ },
+ "hr_total_annual_cost": 822346,
+ "justification": {
+  "fiscal_capacity": {
+   "all_funds_2027": 6080000000,
+   "gap": "Projected $50M 2025 revenue shortfall and $200M 2026 gap (May 2025); the adopted 2027 budget grows General Fund spending about 1 percent on revenue growth of 1.1 percent, with no layoffs or furloughs",
+   "general_fund_2026_appropriations": 1642853548,
+   "general_fund_2027_appropriations": 1661272824,
+   "general_fund_2027_budget_reported": 1684000000,
+   "reserve_policy": "Fiscal Accountability Rule 1.3 (denvergov.org): unassigned fund balance target 15 percent of operating expenditures, floor 10 percent except in a severe crisis; contingency reserve at least 2 percent (charter); TABOR emergency reserve 3 percent",
+   "reserves_actual": "Fund balance about 10 percent in May 2025 (mayor, reported by the Denver Post); projected 10 to 11 percent for end of 2025 (city staff to Mayor-Council, August 2025); 2025 projected reserves 10.3 percent rising to a projected 12 percent at end of 2027 (mayor's 2027 proposed budget deck, denvergov.org)"
+  },
+  "internal_equity": {
+   "appointee_last_raise": 2022,
+   "cumulative_raises_2022_2026_per_ohr_slide": {
+    "career_service_2026_pct": 0.0,
+    "career_service_pct": 15.02,
+    "firefighters_pct": 20.0,
+    "police_pct": 19.75,
+    "sheriff_pct": 24.0
+   },
+   "employee_earnings_multiyear": "NOT COMPUTED: the Denver Open Data Employee Earnings dataset could not be located (see part 1), so a multi-year appointee-vs-median growth computation from that dataset was not possible. The substitute used is OHR's own cumulative 2022-2026 percentages from its slide, plus the adopted 2027 merit figure.",
+   "furlough_2025": {
+    "days_range": "2 to 7 by salary; uniformed law enforcement, fire and 911 exempt; fixed days Aug 29 and Nov 28, 2025",
+    "expected_savings_reported": 10000000,
+    "expected_savings_status": "UNVERIFIED from a primary source: the $10M figure comes from secondary reporting of the mayor's May 2025 announcement; no final city-published furlough savings figure was located"
+   },
+   "merit_2027": {
+    "cost": 10400000,
+    "pct": 2.0,
+    "source": "Adopted 2027 budget (mayor's 2027 proposed budget deck, denvergov.org; budget reporting)"
+   },
+   "pay_table_adjustment_2026": {
+    "pct": 2.4,
+    "source": "OHR Classification Notice No. 1871, 2025-08-08 (denvergov.org): 2.4 percent adjustment to city pay tables effective 2026-01-01"
+   },
+   "payroll_aggregates_third_party": {
+    "average": 71877,
+    "median": 68826,
+    "source": "govsalaries.com aggregation of City of Denver payroll, 2025: 17,386 employees, average $71,877, median $68,826. Third-party aggregation, NOT a city-published figure; used only for scale translations and labeled as such"
+   }
+  },
+  "market_study": {
+   "aviation_basis": "Compared against a survey of large commercial airports, using the last incumbent's pay",
+   "citywide_study_2024": "Denver's 2024 Compensation and Benefits Study (third-party contractor, denvergov.org) found employee pay for 88 percent of 100 benchmark jobs at or above market; it covered Career Service benchmark jobs, not the appointed charter officers",
+   "method": "Targets set at the survey market median for 7 of 12 positions; 5 set above the median for compression (subordinate within about 6 percent of the director; fix adds 10 percent to the subordinate's pay)",
+   "name": "OHR 2026 Market Survey Findings with Compression Analysis",
+   "survey": "123 public agencies surveyed; 54 responded; 49 gave actual pay data (per OHR slide as transcribed by Denver Politics, 2026-11-13)"
+  },
+  "peer_benchmarks_reported": {
+   "atlanta_airport_general_manager": {
+    "pay": 475000,
+    "source": "Providence Journal, November 2026, reporting Atlanta Hartsfield-Jackson's airport head at $475,000 a year (secondary, as reported)"
+   },
+   "chicago_airports_commissioner": {
+    "pay": 360000,
+    "source": "Providence Journal, November 2026, reporting Chicago's airport chief at about $360,000 (secondary, as reported)"
+   },
+   "peer_city_cfo_actuals": "UNVERIFIED: no peer-city CFO actual salary was verified from an open payroll record in this pass; the CFO benchmark used is OHR's own survey median of $244,481 for the finance manager"
+  },
+  "retention_evidence": {
+   "aviation": "Manager of Aviation seat vacant: Phil Washington retired in early 2026; the city launched a global search in August 2026 and a recruiting firm is working on it (committee record as reported); the seat has been open for most of 2026",
+   "not_public": "No public evidence was located of failed searches, declined offers, offer letters, or turnover/tenure statistics for the other ten positions. No tenure table for current holders is published in the record checked.",
+   "sponsor_claim": "Councilmember Sawyer said the city is not remaining competitive in the market for hiring these roles (as reported)",
+   "transportation": "Transportation and Infrastructure executive director Amy Ford's last day was December 5, 2026, as reported (Wisevoter timeline, December 5, 2026); the city is searching to fill both vacancies (sponsor statements as reported)"
+  }
+ },
+ "phasing": {
+  "source": "Sponsor Amanda Sawyer's description of the refiled bill, reported by The Denver Gazette, 2026-11-30 (via Denver Politics, 2026-12-01, and Focal News republication of the Gazette report)",
+  "steps": [
+   {
+    "date": "2027-01-01",
+    "step": "15 percent raise on current salary"
+   },
+   {
+    "date": "2027-07-01",
+    "step": "half of the remaining increase to the HR target"
+   },
+   {
+    "date": "2028-01-01",
+    "step": "the remaining half, reaching the HR target"
+   }
+  ]
+ },
+ "post": {
+  "author": "Heidi Ganahl (@heidiganahl)",
+  "graphic_citations": [
+   "Denver Politicks (Dec 4, 2026; HR figures, bill 26-1762)",
+   "The Denver Gazette (Nov 30, 2026)"
+  ],
+  "posted": "2026-12-07 07:54 MST",
+  "url": "https://x.com/heidiganahl/status/2129952797437341983"
+ },
+ "sponsor_general_fund_estimate": 750000
+}

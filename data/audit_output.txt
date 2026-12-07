@@ -1,0 +1,44 @@
+PASS salary table has exactly 12 positions :: n=12
+PASS current salaries sum to $2,371,238 :: sum=2371238
+PASS target published for City Attorney :: current=216061 target=291483
+PASS target published for Director of Licensing and Consumer Protection :: current=154381 target=201371
+PASS target published for Executive Director of Human Rights and Community Partnerships :: current=170000 target=187825
+PASS target published for Manager of Aviation :: current=346975 target=494368
+PASS target published for Manager of Community Planning and Development :: current=184257 target=234662
+PASS target published for Manager of Finance :: current=185366 target=297000
+PASS target published for Manager of General Services :: current=177332 target=218330
+PASS target published for Manager of Human Services :: current=175876 target=278919
+PASS target published for Manager of Parks and Recreation :: current=170523 target=217432
+PASS target published for Manager of Public Health and Environment :: current=188766 target=238543
+PASS target published for Manager of Safety :: current=206481 target=244228
+PASS target published for Manager of Transportation and Infrastructure :: current=195220 target=289523
+PASS raise pct Manager of Aviation :: computed=42.48 expected~42.48
+PASS raise pct Manager of Finance :: computed=60.22 expected~60.22
+PASS raise pct Director of Licensing and Consumer Protection :: computed=30.44 expected~30.44
+PASS all 12 targets published :: n=12
+PASS slide raises sum to HR total $822,346 :: sum=822346
+PASS three named raises sum to $306,017 :: sum=306017
+PASS remaining nine raises total $516,329 :: remainder=516329
+PASS HR total cost is $822,346
+PASS twelve targets sum to $3,193,684 :: sum=3193684
+PASS target sum exceeds ordinance payroll plus HR total by the $100 slide discrepancy
+PASS General Fund decomposition: 822346 - 147393 - 102943 = 572010
+PASS General Fund ceiling if aviation excluded is $674,953
+PASS fully phased payroll is $3,193,584 on the ordinance-plus-total basis :: 2371238+822346=3193584
+PASS contingency draws sum to $33,500,000 (rounded) :: draws=33500000
+PASS contingency exact total is $33,475,962 and final draw exact is $11,675,962
+PASS final draw itemization sums to $11,675,962 :: sum=11675962
+PASS first two draws are $21,800,000
+PASS liability claims total is $22,800,000 (68.06 pct of contingency)
+PASS finance phased path ends at $297,000 on 2028-01-01 :: path=213170.90 -> 255085.45 -> 297000.00
+PASS 2025 CFO target $266,162 is a 43.59 pct raise (reported as up to 44 pct) :: computed=43.59
+PASS 2025 gaps: 50M (2025) + 200M (2026) = 250M combined
+PASS human scale: $822,346 / 365 = $2,253.00 per day :: 2253.0027
+PASS all six post claims are in the audit set
+PASS section 2: $822,346 is 0.0495 pct of 2027 GF appropriations
+PASS section 2: $822,346 equals 11.95 median-pay FTE years :: 11.95
+PASS section 2: finance current is 24.2 pct below the HR market median
+PASS section 2: average appointee raise is 34.68 pct of current payroll
+PASS section 2: $822,346 is 7.91 pct of the $10.4M 2027 merit pool
+
+AUDIT PASS
